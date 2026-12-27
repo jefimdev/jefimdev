@@ -6,7 +6,7 @@ I'm a software developer from Brazil. I build Windows apps, websites, Discord bo
 
 <p>
 <a href="https://github.com/jefimdev/view-bar-spotify"><img src="assets/view.webp" width="49%" alt="View Bar Spotify: your music, inside the Windows taskbar"></a>
-<a href="https://github.com/jefimdev/fhzipa-inject-app"><img src="assets/fhz.webp" width="49%" align="right" alt="FHZIPA INJECT: iPhone and iPad sideloading on Windows"></a>
+<a href="https://github.com/jefimdev/fhzipa-inject-app"><img src="assets/fhz.webp" width="49%" alt="FHZIPA INJECT: iPhone and iPad sideloading on Windows"></a>
 </p>
 
 - **View Bar Spotify**: now-playing widget for the [WinRust](https://github.com/HuhDept/WinRust) taskbar, with playback controls and an optional 3D player on the desktop. Built with Rust.<br>[Download](https://github.com/jefimdev/view-bar-spotify/releases/latest) · [Source code](https://github.com/jefimdev/view-bar-spotify)
@@ -20,7 +20,7 @@ These don't have a public version yet.
 
 <p>
 <img src="assets/nyx.webp" width="49%" alt="Nyxglass: live wallpapers for Windows 11">
-<img src="assets/arq.webp" width="49%" align="right" alt="FHZ Windows Architect: Windows 11 tweaks with registry backup">
+<img src="assets/arq.webp" width="49%" alt="FHZ Windows Architect: Windows 11 tweaks with registry backup">
 </p>
 
 - **Nyxglass**: 33 wallpapers that react to sound, time of day and the mouse. Built with Rust.
