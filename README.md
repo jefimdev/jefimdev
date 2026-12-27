@@ -18,7 +18,7 @@ I'm a software developer from Brazil. I build Windows apps, websites, Discord bo
 
 ## In development
 
-These don't have a public version yet.
+These don't have a public version yet. Want one? [Vote on colderdev.com](https://colderdev.com/#nyx) with the "Quero versão pública" button. No account needed.
 
 <p>
 <img src="assets/nyx.webp" width="49%" alt="Nyxglass: live wallpapers for Windows 11">
