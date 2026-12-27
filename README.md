@@ -1,6 +1,8 @@
-<img src="assets/banner.svg" width="100%" alt="colderdev: Software for Windows and the web">
+<a href="https://colderdev.com"><img src="assets/banner.svg" width="100%" alt="colderdev: Software for Windows and the web"></a>
 
 I'm a software developer from Brazil. I build Windows apps, websites, Discord bots and automations, and I work on the whole product, from the interface to the installer.
+
+**Website:** [colderdev.com](https://colderdev.com)
 
 ## Projects
 
